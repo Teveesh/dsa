@@ -10,10 +10,11 @@ public:
             if(nums[i]!=nums[j]){
                 nums[k]=nums[j];
                 k++;
-               i=j;
+               i++;
                 j++;
             }else{
                 j++;
+                i++;
             }
         }
         return k;
